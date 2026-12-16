@@ -1,0 +1,6 @@
+*.nc
+*.joblib
+__pycache__/
+*.pyc
+training_table*.csv
+*predictions*.csv
